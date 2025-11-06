@@ -43,33 +43,33 @@ clint@clintharvey.net
 
 ## Projects Highlights
 
-### July 2022 - December 2024 - Frontier Sales CRM
+#### July 2022 - December 2024 - Frontier Sales CRM
 
 > Designed and led the full implementation of a Sales CRM built on Dynamics 365. Worked with internal and external teams to define data models, customize workflows, and integrate with enterprise systems. Ensured performance, reusability, and maintainability of architecture.
 
-### January 2022 - December 2022 - Enterprise Message Based Integration Pattern Design
+#### January 2022 - December 2022 - Enterprise Message Based Integration Pattern Design
 
 > Established and documented a new org-wide message-based integration pattern using AWS SNS/SQS. Replaced brittle batch processes with scalable, asynchronous pipelines. The pattern was adopted across multiple teams.
 
-### March 2019 - December 2020 - Frontier (Wellmark's Customer Service implementation of Dynamics 365)
+#### March 2019 - December 2020 - Frontier (Wellmark's Customer Service implementation of Dynamics 365)
 
 > Collaborated with Accenture and Cognizant to implement Dynamics 365 Customer Service functionality, embedded custom data viewers, and built AWS pipelines for data sync and analytics. Resulted in faster issue resolution and stronger data visibility.
 
-### February 2018 - February 2019 - MyWellmark
+#### February 2018 - February 2019 - MyWellmark
 
 > Rebuilt a legacy .NET member portal using Angular, Node.js APIs, and AWS services (Lambda, API Gateway, ECS, DynamoDB). The modernized architecture improved reliability, security, and user experience.
 
 
-### June 2014 - Feb 2016 - Jeb!2016 - WordPress site
+#### June 2014 - Feb 2016 - Jeb!2016 - WordPress site
 
 > Joined the digital team to overhaul the campaign site. Integrated a donation API, built a WooCommerce store, and enabled real-time reporting to meet compliance requirements. Served as technical lead working alongside the campaign’s digital staff.
 
 
-### March 2013 - May 2013 - Principal Charity Classic - Mobile Application
+#### March 2013 - May 2013 - Principal Charity Classic - Mobile Application
 
 > Built a CMS and XML API to serve both iOS and Android apps. Implemented a check-in system and Facebook API integration. Developed delta-feed logic for app refresh efficiency.
 
-### March 2012 - September 2012 - ScheelsSocial - Fish Tales
+#### March 2012 - September 2012 - ScheelsSocial - Fish Tales
 
 > Architected a WordPress + iPad app integration for in-store photo sharing. Created custom post types, image hosting, social sharing, and slideshow functionality.
 
